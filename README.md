@@ -40,7 +40,6 @@ Then a complete formatted preview of the resume should be displayed
 
 #7. US-7: Manage Templates (Admin)
     
-As an admin, I want to add or update resume templates so that users have modern design options.
--Given the admin is logged into the admin panel
--When a new template design is uploaded and published
--Then the new template should become visible to all users
+- Given the admin is logged into the admin panel
+- When a new template design is uploaded and published
+- Then the new template should become visible to all users
